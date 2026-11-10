@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fafaf8"/>
+  <path d="M70 75H1130M70 555H1130" stroke="#daddd4"/>
+  <circle cx="100" cy="125" r="29" fill="none" stroke="#232a21"/>
+  <text x="78" y="134" fill="#232a21" font-family="Arial,sans-serif" font-size="25">ms.</text>
+  <text x="155" y="134" fill="#62675e" font-family="Arial,sans-serif" font-size="19" letter-spacing="3">SOFTWARE ENGINEER</text>
+  <text x="70" y="280" fill="#1b1d19" font-family="Arial,sans-serif" font-size="89" font-weight="600" letter-spacing="-5">Mehdi Souayed.</text>
+  <text x="75" y="350" fill="#62675e" font-family="Arial,sans-serif" font-size="31">Backend · Full stack · Production infrastructure · Edge AI</text>
+  <text x="75" y="422" fill="#1b1d19" font-family="Arial,sans-serif" font-size="25">From client discovery to delivery and operation.</text>
+  <text x="75" y="514" fill="#62675e" font-family="Arial,sans-serif" font-size="20">Sousse, Tunisia · Open to remote opportunities and relocation</text>
+</svg>
